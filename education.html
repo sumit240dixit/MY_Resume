@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Education - Developer Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Academic Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#030712] text-slate-100 font-sans antialiased selection:bg-indigo-500 selection:text-white min-h-screen flex flex-col justify-between overflow-x-hidden">
+
+    <!-- Ambient Glow Background Elements -->
+    <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+        <div class="absolute -top-40 -left-40 w-[300px] md:w-[500px] h-[300px] md:h-[500px] bg-indigo-600/15 rounded-full blur-[100px] md:blur-[120px] animate-pulse-slow"></div>
+        <div class="absolute top-1/3 -right-40 w-[300px] md:w-[500px] h-[300px] md:h-[500px] bg-purple-600/15 rounded-full blur-[100px] md:blur-[120px] animate-pulse-slow" style="animation-delay: 2s;"></div>
+        <div class="absolute -bottom-20 left-1/3 w-[250px] md:w-[400px] h-[250px] md:h-[400px] bg-blue-600/10 rounded-full blur-[80px] md:blur-[100px]"></div>
+    </div>
+
+    <!-- Header / Navbar Minimal -->
+    <header class="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-8 flex justify-between items-center">
+        <div class="flex items-center gap-2.5 sm:gap-3">
+            <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 flex items-center justify-center shadow-lg shadow-indigo-500/30 ring-1 ring-white/20">
+                <i class="fa-solid fa-graduation-cap text-white text-sm sm:text-base"></i>
+            </div>
+            <span class="font-bold text-sm sm:text-base tracking-tight bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent">View Education</span>
+        </div>
+        <div class="text-[11px] sm:text-xs font-semibold tracking-wider text-indigo-300 uppercase bg-indigo-950/60 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full border border-indigo-500/30 shadow-sm backdrop-blur-md flex items-center gap-1.5 sm:gap-2">
+            <span class="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-indigo-400 animate-ping"></span>
+            Recruiter View
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="relative z-10 w-full max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-10 flex-grow">
+        
+        <!-- Section Title & Subtitle -->
+        <div class="text-center mb-12 sm:mb-16 space-y-3 sm:space-y-4">
+            <div class="inline-flex items-center gap-2 px-3 sm:px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-slate-800 text-indigo-400 text-xs font-medium tracking-wide shadow-inner">
+                <i class="fa-solid fa-timeline text-[10px]"></i> Journey of Excellence
+            </div>
+            <h1 class="text-3xl sm:text-4xl md:text-6xl font-extrabold tracking-tight bg-gradient-to-r from-white via-slate-100 to-slate-400 bg-clip-text text-transparent">
+                Educational Journey
+            </h1>
+            <p class="text-slate-400 text-sm sm:text-base md:text-lg max-w-xl mx-auto font-normal leading-relaxed px-2">
+                My academic foundation, core engineering coursework, and milestones shaping my technical mindset.
+            </p>
+        </div>
+
+        <!-- Timeline Container (Adjusted padding and left border offset for small screens) -->
+        <div class="relative border-l border-slate-800/80 ml-3 sm:ml-8 md:ml-32 space-y-8 sm:space-y-12">
+
+            <!-- B.Tech Card (Primary Focus - Ultra Modern Glow & 3D Tilt) -->
+            <div class="relative pl-6 sm:pl-8 md:pl-12 group perspective-1000">
+                <!-- Timeline Glowing Dot Indicator -->
+                <div class="absolute -left-[15px] sm:-left-[17px] top-1.5 w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-gradient-to-tr from-indigo-500 to-purple-600 flex items-center justify-center ring-4 ring-[#030712] shadow-xl shadow-indigo-500/40 group-hover:scale-125 transition-transform duration-300">
+                    <i class="fa-solid fa-laptop-code text-white text-[10px] sm:text-xs"></i>
+                </div>
+
+                <!-- Modern 3D Glass Card -->
+                <div class="relative bg-gradient-to-b from-slate-900/90 to-slate-900/60 border border-indigo-500/40 rounded-2xl sm:rounded-3xl p-5 sm:p-6 md:p-8 shadow-2xl shadow-indigo-950/30 backdrop-blur-xl group-hover:border-indigo-500/80 transition-all duration-500 overflow-hidden transform-gpu group-hover:rotate-x-1 group-hover:rotate-y-1 group-hover:scale-[1.01]">
+                    
+                    <!-- Decorative corner gradient highlight -->
+                    <div class="absolute top-0 right-0 w-24 sm:w-32 h-24 sm:h-32 bg-gradient-to-br from-indigo-500/10 to-transparent rounded-bl-full pointer-events-none"></div>
+
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                        <div>
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-400 font-semibold text-xs mb-3 border border-indigo-500/20 shadow-sm">
+                                <i class="fa-solid fa-award text-[10px]"></i> Undergraduate Degree
+                            </span>
+                            <h2 class="text-xl sm:text-2xl md:text-3xl font-extrabold text-white tracking-tight group-hover:text-indigo-200 transition-colors">
+                                B.Tech in Computer Science & Engineering
+                            </h2>
+                        </div>
+                        <div class="text-left sm:text-right flex-shrink-0">
+                            <span class="text-xs font-bold text-indigo-300 bg-indigo-950/80 px-3 sm:px-3.5 py-1.5 rounded-xl border border-indigo-700/50 inline-flex items-center gap-1.5 shadow-inner">
+                                <i class="fa-regular fa-calendar-days"></i> Expected 2027
+                            </span>
+                        </div>
+                    </div>
+
+                    <p class="text-slate-300 font-medium text-xs sm:text-sm md:text-base mb-6 flex flex-wrap items-center gap-1.5 sm:gap-2">
+                        <span class="inline-flex items-center gap-1.5 text-indigo-400">
+                            <i class="fa-solid fa-university"></i> KCC Institute of Technology and Management
+                        </span>
+                        <span class="text-slate-500 hidden sm:inline">|</span>
+                        <span class="text-slate-400 text-[11px] sm:text-xs md:text-sm">Dr. A.P.J. Abdul Kalam Technical University (AKTU)</span>
+                    </p>
+
+                    <!-- Metrics / Focus Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4 pt-4 border-t border-slate-800/80">
+                        <div class="flex items-center gap-3.5 bg-slate-950/60 p-3 sm:p-3.5 rounded-2xl border border-slate-800/80 hover:border-slate-700 transition-colors col-span-1 sm:col-span-2">
+                            <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-indigo-500/20 to-indigo-500/10 flex items-center justify-center text-indigo-400 font-bold border border-indigo-500/20 shadow-inner flex-shrink-0">
+                                <i class="fa-solid fa-chart-line text-sm"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <div class="text-[11px] sm:text-xs font-medium text-slate-400">Current Standing</div>
+                                <div class="text-xs sm:text-sm font-bold text-white mt-0.5 flex flex-wrap items-center gap-2">
+                                    <span class="opacity-[0.02] transition-opacity duration-300 hover:opacity-100 cursor-default">6.5 / 10 CGPA</span>
+                                    <span class="text-[10px] sm:text-xs font-normal text-indigo-300 bg-indigo-950/50 px-1.5 py-0.5 rounded border border-indigo-900/50 opacity-[0.02]">Up to 6th Sem</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Class 12 Card -->
+            <div class="relative pl-6 sm:pl-8 md:pl-12 group perspective-1000">
+                <!-- Timeline Dot Indicator -->
+                <div class="absolute -left-[15px] sm:-left-[17px] top-1.5 w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-slate-900 border border-slate-700 flex items-center justify-center ring-4 ring-[#030712] group-hover:border-slate-400 group-hover:bg-slate-800 transition-all duration-300">
+                    <i class="fa-solid fa-school text-slate-400 group-hover:text-white text-[10px] sm:text-xs"></i>
+                </div>
+
+                <!-- Card Content -->
+                <div class="bg-slate-900/50 border border-slate-800/70 rounded-2xl sm:rounded-3xl p-5 sm:p-6 md:p-8 backdrop-blur-md group-hover:border-slate-700 group-hover:bg-slate-900/80 transition-all duration-300 transform-gpu group-hover:scale-[1.01]">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                        <div>
+                            <span class="inline-block px-3 py-1 rounded-full bg-slate-800/80 text-slate-300 font-medium text-xs mb-2 border border-slate-700/50">
+                                Senior Secondary (Class 12)
+                            </span>
+                            <h2 class="text-base sm:text-lg md:text-xl font-bold text-white group-hover:text-slate-100 transition-colors">
+                                Higher Secondary Education
+                            </h2>
+                        </div>
+                        <span class="text-xs font-semibold text-indigo-300 bg-slate-800/60 px-3 py-1 rounded-lg border border-slate-700/60 w-fit">
+                            CBSE Board
+                        </span>
+                    </div>
+
+                    <p class="text-slate-300 font-medium text-xs sm:text-sm mb-2 flex items-center gap-2">
+                        <i class="fa-solid fa-building-columns text-slate-400"></i> Indus Valley Public School
+                    </p>
+                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                        Focused heavily on core sciences and mathematics, establishing foundational analytical capabilities for software engineering.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Class 10 Card -->
+            <div class="relative pl-6 sm:pl-8 md:pl-12 group perspective-1000">
+                <!-- Timeline Dot Indicator -->
+                <div class="absolute -left-[15px] sm:-left-[17px] top-1.5 w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-slate-900 border border-slate-700 flex items-center justify-center ring-4 ring-[#030712] group-hover:border-slate-400 group-hover:bg-slate-800 transition-all duration-300">
+                    <i class="fa-solid fa-award text-slate-400 group-hover:text-white text-[10px] sm:text-xs"></i>
+                </div>
+
+                <!-- Card Content -->
+                <div class="bg-slate-900/50 border border-slate-800/70 rounded-2xl sm:rounded-3xl p-5 sm:p-6 md:p-8 backdrop-blur-md group-hover:border-slate-700 group-hover:bg-slate-900/80 transition-all duration-300 transform-gpu group-hover:scale-[1.01]">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                        <div>
+                            <span class="inline-block px-3 py-1 rounded-full bg-slate-800/80 text-slate-300 font-medium text-xs mb-2 border border-slate-700/50">
+                                Secondary (Class 10)
+                            </span>
+                            <h2 class="text-base sm:text-lg md:text-xl font-bold text-white group-hover:text-slate-100 transition-colors">
+                                Secondary School Education
+                            </h2>
+                        </div>
+                        <span class="text-xs font-semibold text-indigo-300 bg-slate-800/60 px-3 py-1 rounded-lg border border-slate-700/60 w-fit">
+                            CBSE Board
+                        </span>
+                    </div>
+
+                    <p class="text-slate-300 font-medium text-xs sm:text-sm mb-2 flex items-center gap-2">
+                        <i class="fa-solid fa-building-columns text-slate-400"></i> Indus Valley Public School
+                    </p>
+                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+                        Built strong fundamentals across core academic subjects with exceptional performance in logical reasoning and introductory computer applications.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-8 text-center border-t border-slate-900 text-slate-500 text-xs flex flex-col sm:flex-row items-center justify-between gap-3">
+        <span>Designed for Professional Developer Portfolio</span>
+        <span class="text-indigo-400/80 font-medium">Academics Verified &bull; 2026</span>
+    </footer>
+
+</body>
+</html>
